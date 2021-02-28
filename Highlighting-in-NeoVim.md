@@ -39,3 +39,7 @@ The easiest option I've found is to create a `queries/glimmer` directory inside 
 mkdir -p $DOTFILES/nvim/queries/glimmer
 ln -s ~/Code/tree-sitter-glimmer/queries/highlights.scm $DOTFILES/nvim/queries/glimmer/
 ```
+
+## Tips and Tricks
+
+* Run `:TSUpdate glimmer` after pulling any new changes to the grammar to ensure `nvim-treesitter` includes the latest changes
